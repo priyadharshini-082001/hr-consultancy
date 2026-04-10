@@ -72,41 +72,25 @@
                             <li>
                                 <a href="about.html">About</a>
                             </li>
-                            <li class="dropdown">
+
+                     <li class="dropdown">
                                 <a href="#">Services</a>
-                                <ul>
-                                    <li><a href="team.html">HR Consultancy & Recruitment</a></li>
-                                    <li><a href="team-carousel.html">Import & Export – Global Trading</a></li>
-                                    <li><a href="team-details.html">Digital Marketing Services</a></li>
-                                    <li><a href="reviews.html">Web & App Development</a></li>
+                                   <ul>
+                                    <li><a href="hrconsultancy.html">HR Consultancy & Recruitment</a></li>
+                                    <li><a href="import.html">Import & Export – Global Trading</a></li>
+                                    <li><a href="digi.html">Digital Marketing Services</a></li>
+                                    <li><a href="web.html">Web & App Development</a></li>
                                 </ul>
                             </li>
-                            <li class="dropdown">
-                                <a href="#">Industries</a>
-                            <ul>
-    <li><a href="#">Information Technology</a></li>
-    <li><a href="#">Manufacturing</a></li>
-    <li><a href="#">Construction</a></li>
-    <li><a href="#">Healthcare</a></li>
-    <li><a href="#">Retail</a></li>
-    <li><a href="#">Logistics</a></li>
-    <li><a href="#">Banking & Finance</a></li>
-    <li><a href="#">Education</a></li>
-    <li><a href="#">Import & Export Businesses</a></li>
-    <li><a href="#">Hospitality</a></li>
-    <li><a href="#">Real Estate</a></li>
-    <li><a href="#">Textile Industry</a></li>
-    <li><a href="#">Pharmaceutical Industry</a></li>
-    <li><a href="#">Automobile Industry</a></li>
-</ul>
+                                <li>
+                                <a href="recruitment.html">RECRUITMENT</a>
                             </li>
-                            <li>
-                                <a href="#">FAQ</a>
-                             
+  <li>
+                                <a href="faq.html">FAQ</a>
                             </li>
-                           
+
                             <li>
-                                <a href="contact.html">Contact</a>
+                                <a href="contact.html">CONTACT</a>
                             </li>
                             <li class="dot"></li>
                         </ul>
@@ -138,7 +122,7 @@
 						<div class="pbmit-title-bar-content-inner">
 							<div class="pbmit-tbar">
 								<div class="pbmit-tbar-inner container">
-									<h1 class="pbmit-tbar-title" style="color: aliceblue;">ABOUT</h1>
+									<h1 class="pbmit-tbar-title" style="color: aliceblue;font-size: large;">ABOUT</h1>
 								</div>
 							</div>
 							<div class="pbmit-breadcrumb">
@@ -264,16 +248,41 @@ We support businesses across industries with reliable, scalable, and result-driv
 
 
 
+<script>
+    const faqs = document.querySelectorAll(".faq-item");
+
+    faqs.forEach(item => {
+        item.querySelector(".faq-question").addEventListener("click", () => {
+            item.classList.toggle("active");
+        });
+    });
+</script>
+
+
+<script>
+    const faders = document.querySelectorAll('.fade-in');
+
+    window.addEventListener('scroll', () => {
+        faders.forEach(el => {
+            const rect = el.getBoundingClientRect().top;
+            if (rect < window.innerHeight - 100) {
+                el.classList.add('show');
+            }
+        });
+    });
+</script>
 
 
 
 
 
+        
+           <!-- Font Awesome -->
 
+     
+           <!-- Font Awesome -->
 
-                                                             
-
-<footer class="footer-advanced">
+<footer class="footer-advanced" >
 
     <!-- Waves -->
     <div class="waves">
@@ -281,14 +290,14 @@ We support businesses across industries with reliable, scalable, and result-driv
         <div class="wave"></div>
     </div>
 
-    <div class="container">
+    <div class="container" >
         <div class="row">
 
             <!-- About -->
             <div class="col-lg-4 col-md-6">
                 <div class="footer-card">
-                    <h3>Infinity Crest Group Pvt Ltd</h3>
-                    <p>
+                    <h3 style="font-size: large;">Infinity Crest Group Pvt Ltd</h3>
+                    <p style="font-size: smaller;">
                         We provide recruitment, global trading, digital marketing, and technology solutions to grow your business.
                     </p>
 
@@ -303,7 +312,7 @@ We support businesses across industries with reliable, scalable, and result-driv
 
             <!-- Contact -->
             <div class="col-lg-4 col-md-6">
-                <div class="footer-card">
+                <div class="footer-card" style="font-size: medium;">
                     <h3>Contact</h3>
                     <p><i class="fas fa-map-marker-alt"></i> Madurai, Tamil Nadu</p>
                     <p><i class="fas fa-phone"></i> +91 9486564955</p>
@@ -315,11 +324,11 @@ We support businesses across industries with reliable, scalable, and result-driv
             <div class="col-lg-4 col-md-6">
                 <div class="footer-card">
                     <h3>Quick Links</h3>
-                    <ul>
-                        <li><a href="#">Home</a></li>
-                        <li><a href="#">About</a></li>
-                        <li><a href="#">Services</a></li>
-                        <li><a href="#">Industries</a></li>
+                    <ul style="font-size:smaller;">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="hrconsultancy.html">Services</a></li>
+                        <li><a href="recruitment.html">Recruitment</a></li>
                     </ul>
                 </div>
             </div>
@@ -327,17 +336,13 @@ We support businesses across industries with reliable, scalable, and result-driv
         </div>
     </div>
 
-   <p class="footer-copy">
+   <p class="footer-copy" style="text-align: center;font-size: smaller;">
   © 2026 Infinity Crest Group Pvt Ltd 
-  <span>Design & Developed by Priya</span>
 </p>
 
 </footer>
 
-<a href="https://wa.me/919486564955" class="whatsapp-float" target="_blank">
-    <span class="whatsapp-text">Chat with Us</span>
-    <i class="fab fa-whatsapp"></i>
-</a>
+
     </div><!-- /.page-wrapper -->
 
 
@@ -358,11 +363,11 @@ We support businesses across industries with reliable, scalable, and result-driv
             <ul class="mobile-nav__contact list-unstyled">
                 <li>
                     <i class="fa fa-envelope"></i>
-                    <a href="mailto:needhelp@tolak.com">needhelp@tolak.com</a>
+                    <a href="mailto:needhelp@tolak.com">hr.infinitycrest@gmail.com</a>
                 </li>
                 <li>
                     <i class="fa fa-phone-alt"></i>
-                    <a href="tel:666-888-0000">666 888 0000</a>
+                    <a href="tel:666-888-0000">8610588388</a>
                 </li>
             </ul><!-- /.mobile-nav__contact -->
             <div class="mobile-nav__social">
@@ -410,22 +415,22 @@ We support businesses across industries with reliable, scalable, and result-driv
                 <a href="index.html" aria-label="logo image"><img src="assets/images/logo-light.png" alt="Tolak HTML" width="184"></a>
             </div><!-- /.sidebar-one__logo-box -->
             <p class="sidebar-one__text">
-                Mauris ut enim sit amet lacus ornare ullamcor. Praesent placerat nequ
-                puru rhoncu tincidunt odio ultrices. Sed feugiat feugiat felis.
+            Infinity Crest Group Pvt Ltd
             </p>
             <h4 class="sidebar-one__title">Contact Info:</h4>
             <ul class="sidebar-one__info">
                 <li>
                     <span class="fas fa-map-marker-alt"></span>
-                    27, Dhaka London City Dhaka, Bangladesh
+          Madurai, Tamil Nadu, India
                 </li>
                 <li>
                     <span class="fas fa-clock"></span>
-                    Mon - Fri: 8.00 am. - 6.00 pm.
+                 Monday - Saturday <br>
+        9:30 AM to 6:00 PM
                 </li>
                 <li>
                     <span class="fas fa-envelope"></span>
-                    <a href="tel:09969569535">099 695 695 35</a>
+                    <a href="tel:09969569535">8610588388</a>
                 </li>
             </ul>
             <div class="sidebar-one__social">
@@ -463,30 +468,6 @@ We support businesses across industries with reliable, scalable, and result-driv
     </a>
 
 
-<script>
-    const faqs = document.querySelectorAll(".faq-item");
-
-    faqs.forEach(item => {
-        item.querySelector(".faq-question").addEventListener("click", () => {
-            item.classList.toggle("active");
-        });
-    });
-</script>
-
-
-<script>
-    const faders = document.querySelectorAll('.fade-in');
-
-    window.addEventListener('scroll', () => {
-        faders.forEach(el => {
-            const rect = el.getBoundingClientRect().top;
-            if (rect < window.innerHeight - 100) {
-                el.classList.add('show');
-            }
-        });
-    });
-</script>
-
     <script src="assets/vendors/jquery/jquery-3.7.0.min.js"></script>
     <script src="assets/vendors/bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="assets/vendors/bootstrap-select/bootstrap-select.min.js"></script>
@@ -520,7 +501,7 @@ We support businesses across industries with reliable, scalable, and result-driv
 </body>
 
 <div class="whatsapp-container">
-  <a href="https://wa.me/919876543210?text=Hi%20I%20need%20help" target="_blank">
+  <a href="https://wa.me/919486564955?text=Hi%20I%20need%20help" target="_blank">
     
     <span class="whatsapp-text">Chat with us</span>
     

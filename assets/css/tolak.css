@@ -17,7 +17,7 @@
 :root {
   --tolak-font: "Rubik", sans-serif;
   --tolak-heading-font: "Raleway", sans-serif;
-  --tolak-text: #636363;
+  --tolak-text: #000000;
   --tolak-text-rgb: 99, 99, 99;
   --tolak-text2: #9fa0a0;
   --tolak-text2-rgb: 159, 160, 160;
@@ -25909,7 +25909,7 @@ background-color: rgba(0, 0, 0, 0.386);
 
 .footer-advanced {
     position: relative;
-    background: linear-gradient(135deg, #0a2a6c, #1e5bd7);
+    background:#0d1b6b;
     color: #fff;
     padding-top: 120px;
     overflow: hidden;

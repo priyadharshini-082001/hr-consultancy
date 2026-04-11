@@ -243,8 +243,9 @@
             <div class="col-lg-4 col-md-6">
                 <div class="footer-card" style="font-size: medium;">
                     <h3>Contact</h3>
-                    <p><i class="fas fa-map-marker-alt"></i> Madurai, Tamil Nadu</p>
-                    <p><i class="fas fa-phone"></i> +91 9486564955</p>
+                    <p><i class="fas fa-map-marker-alt"></i>5th floor, Meenakshi Elite,
+                         Cauvery Nagar West, Natchathira Nagar, Thanjavur, Tamil Nadu 613007</p>
+                    <p><i class="fas fa-phone"></i>+918610588388</p>
                     <p><i class="fas fa-envelope"></i> contact.infinitycrest@gmail.com</p>
                 </div>
             </div>
@@ -350,7 +351,7 @@
             <ul class="sidebar-one__info">
                 <li>
                     <span class="fas fa-map-marker-alt"></span>
-          Madurai, Tamil Nadu, India
+         5th floor, Meenakshi Elite, Cauvery Nagar West, Natchathira Nagar, Thanjavur, Tamil Nadu 613007
                 </li>
                 <li>
                     <span class="fas fa-clock"></span>
@@ -441,6 +442,15 @@
 
   </a>
 </div>
+<script>
+    const faqs = document.querySelectorAll(".faq-item");
+
+    faqs.forEach(item => {
+        item.querySelector(".faq-question").addEventListener("click", () => {
+            item.classList.toggle("active");
+        });
+    });
+</script>
 
 <!-- Mirrored from bracketweb.com/tolak-html/main/index-2.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 05 Apr 2026 05:35:11 GMT -->
 </html>

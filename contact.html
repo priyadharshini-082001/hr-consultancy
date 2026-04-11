@@ -101,9 +101,9 @@
                             <span></span>
                         </div><!-- /.mobile-nav__toggler -->
                       <!-- /.search-toggler -->
-                        <a href="contact.html" class="tolak-btn-two tolak-btn-two--home-seven main-header-seven__btn">
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdi000aRBF6mZAVoJC5KDN0F5umYlz80gAY15_UAxKnQ4cn-g/viewform?usp=publish-editor" class="tolak-btn-two tolak-btn-two--home-seven main-header-seven__btn">
                             <span class="tolak-btn-two__left-star"></span>
-                            <span>Hire Talent<i class="tolak-icons-two-arrow-right-short"></i></span>
+                            <span>Employer Registeration<i class="tolak-icons-two-arrow-right-short"></i></span>
                             <span class="tolak-btn-two__right-star"></span>
                         </a><!-- /.thm-btn main-header-seven__btn -->
                     </div><!-- /.main-header-seven__right -->
@@ -246,7 +246,9 @@
                         </p>
 
                         <!-- FORM -->
-                        <form class="contact-two__form contact-form-validated form-one" action="#">
+                        <form id="contactForm" class="contact-two__form contact-form-validated form-one" 
+                        action="https://script.google.com/macros/s/AKfycbzRbmDn12DmAfDTFCK5SBVR5U49qBHmUuK6y4uxzLCFa9wiQO8pABnoW0pzuvHNlSoj/exec">
+                  
                             <div class="form-one__group">
                                 
                                 <div class="form-one__control" style="border: 1px solid rgb(26, 12, 121);">
@@ -257,19 +259,28 @@
                                     <input type="email" name="email" placeholder="Email address" required>
                                 </div>
 
-                                <div class="form-one__control form-one__control--full" style="border: 1px solid rgb(26, 12, 121);">
-                                    <textarea name="message" placeholder="Message" required></textarea>
+         <div class="form-one__control" style="border: 1px solid rgb(26, 12, 121);">
+                                    <input type="tel" name="phone" placeholder="phone number" required>
+                                </div>
+
+                                <div class="form-one__control form-one__control--full"
+                                 style="border: 1px solid rgb(26, 12, 121);">
+                                    <textarea name="message" placeholder="Message"></textarea>
                                 </div>
 
                                 <div class="form-one__control form-one__control--full" >
                                     <button type="submit" class="tolak-btn">
                                         <b>Send Message</b><span></span>
                                     </button>
+
+                             <a href="https://docs.google.com/forms/d/e/1FAIpQLSeZX-wgfw_Tdt1dNvnjjH9piv3Am2BGYEiHyAB7L4_AXezY6Q/viewform?usp=header" target="_blank" class="resume-btn" style="margin-top: 3%;">
+    <b>Resume Upload</b>
+    <span></span>
+</a>
                                 </div>
 
                             </div>
                         </form>
-
                     </div>
                 </div>
 
@@ -278,6 +289,14 @@
     </div>
 </section>
 
+<div id="successPopup" class="success-popup">
+    <div class="popup-content">
+        <div class="tick">✔</div>
+        <h3>Message Sent Successfully!</h3>
+        <p>Our team will contact you shortly.</p>
+        <button onclick="closePopup()">OK</button>
+    </div>
+</div>
         
            <!-- Font Awesome -->
 
@@ -497,6 +516,48 @@
     <!-- chart js -->
     <script src="assets/vendors/chart/chart.js"></script>
     <script src="assets/vendors/chart/custome-chart.js"></script>
+
+
+<script id="formjs">
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const data = {
+        name: document.querySelector("input[name='name']").value,
+        email: document.querySelector("input[name='email']").value,
+        phone: document.querySelector("input[name='phone']").value,
+        message: document.querySelector("textarea[name='message']").value
+    };
+
+    fetch("https://script.google.com/macros/s/AKfycbzwFKSTGHBRpu4csw1F1FlQ5s-_Li1pXVGvA_n_4-_VQt5Cc9NNJe_ASqx7t8NhrYuU/exec", {
+        method: "POST",
+        body: JSON.stringify(data)
+    })
+    .then(res => res.text())
+    .then(response => {
+        // ✅ Show popup instead of alert
+        document.getElementById("successPopup").style.display = "flex";
+
+        document.getElementById("contactForm").reset();
+    })
+    .catch(error => {
+        alert("Error! Try again.");
+        console.log(error);
+    });
+});
+</script>
+
+
+<script>
+function closePopup() {
+    document.getElementById("successPopup").style.display = "none";
+}
+</script>
+
+
+
+
+
 
     <!-- template js -->
     <script src="assets/js/tolak.js"></script>

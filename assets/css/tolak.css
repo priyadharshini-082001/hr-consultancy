@@ -2516,7 +2516,7 @@ h6 {
 }
 .form-one__control--full {
   grid-column-start: 1;
-  grid-column-end: -1;
+
 }
 .form-one .bootstrap-select:not([class*=col-]):not([class*=form-control]):not(.input-group-btn) {
   width: 100%;
@@ -2536,6 +2536,7 @@ h6 {
 .form-one .bootstrap-select > .dropdown-toggle,
 .form-one input[type=text],
 .form-one input[type=email],
+.form-one input[type=tel],
 .form-one textarea {
   display: block;
   width: 100%;
@@ -26771,5 +26772,94 @@ background-color: rgba(0, 0, 0, 0.386);
     @keyframes scroll {
         100% { transform: translateX(-600px); }
     }
+}
+
+.success-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.popup-content {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    width: 320px;
+    animation: popUp 0.4s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.tick {
+    font-size: 40px;
+    color: #25D366;
+    margin-bottom: 10px;
+}
+
+.popup-content h3 {
+    color: #0B2A5B;
+    margin-bottom: 10px;
+}
+
+.popup-content p {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.popup-content button {
+    background: #1E90FF;
+    color: #fff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+@keyframes popUp {
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.resume-btn {
+    position: relative;
+    display: inline-block;
+    padding: 12px 30px;
+    background: #0B2A5B;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+
+}
+
+/* Hover Effect */
+.resume-btn:hover {
+    background: #1E90FF;
+}
+
+/* Animated span effect (like your button style) */
+.resume-btn span {
+    position: absolute;
+    width: 0;
+    height: 100%;
+    background: rgba(255,255,255,0.2);
+    top: 0;
+    left: 0;
+    transition: 0.4s;
 }
 

@@ -14082,6 +14082,7 @@ body.megamenu-popup-active .mobile-nav__content {
   line-height: 1;
   background: linear-gradient(to right, currentcolor 0%, currentcolor 100%) 0px 95%/0px 1px no-repeat;
   transition: all 500ms ease;
+  color: aliceblue;
 }
 .about-one__content__list li:hover p {
   background-size: 100% 1px;
@@ -26128,6 +26129,17 @@ background-color: rgba(0, 0, 0, 0.386);
 .slide{
     width: 220px;
     margin: 10px;
+    padding: 2px;
+    text-align: center;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+    background: border-box 1px #0a58ca;
+    color:white;
+}
+.slide1{
+    width: 220px;
+    margin: 10px;
     padding: 12px;
     text-align: center;
     border-radius: 30px;
@@ -26135,7 +26147,7 @@ background-color: rgba(0, 0, 0, 0.386);
     backdrop-filter: blur(10px);
     transition: 0.3s;
     background:#0a58ca;
-    color:whitesmoke;
+    color:white;
 }
 
 /* Animation */
@@ -26543,6 +26555,221 @@ background-color: rgba(0, 0, 0, 0.386);
 
     .card ul li {
         font-size: 14px;
+    }
+}
+
+/* ==============================
+   TESTIMONIAL SECTION
+============================== */
+.testimonial-slider {
+    padding: 80px 15px;
+    background: #f5f7fb;
+    text-align: center;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+
+.section-title {
+    font-size: 32px;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    color: #333;
+    margin-bottom: 40px;
+    font-size: 14px;
+}
+
+/* ==============================
+   SLIDER
+============================== */
+.slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.slide-track {
+    display: flex;
+    gap: 10px;
+    animation: scroll 25s linear infinite;
+}
+
+.slide {
+    min-width: 350px;
+    max-width: 300px;
+    flex: 0 0 auto;
+}
+
+/* Pause on hover */
+.slider:hover .slide-track {
+    animation-play-state: paused;
+}
+
+/* ==============================
+   CARD
+============================== */
+.testimonial-card.google-style {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: left;
+
+    /* Clean soft shadow */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+    /* Remove any borders */
+    border: none;
+    outline: none;
+
+    transition: 0.3s ease;
+}
+
+
+/* ==============================
+   HEADER
+============================== */
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.google-logo {
+    width: 60px;
+}
+
+.verified {
+    font-size: 11px;
+    color: #000;
+    background: #eee;
+    padding: 4px 8px;
+    border-radius: 20px;
+}
+
+/* ==============================
+   CLIENT
+============================== */
+.top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-size: cover;
+}
+
+.avatar1 {
+    background-image: url('https://cdn-icons-png.flaticon.com/512/4140/4140048.png');
+}
+.avatar2 {
+    background-image: url('https://cdn-icons-png.flaticon.com/512/4140/4140051.png');
+}
+.avatar3 {
+    background-image: url('https://cdn-icons-png.flaticon.com/512/4140/4140061.png');
+}
+
+.top h4 {
+    margin: 0;
+    font-size: 15px;
+    color: #000;
+}
+
+.top span {
+    font-size: 12px;
+    color: #555;
+}
+
+/* ==============================
+   STARS + TEXT
+============================== */
+.stars {
+    color: #000;
+    font-size: 14px;
+    margin: 6px 0;
+}
+
+.testimonial-card p {
+    font-size: 13px;
+    color: #222;
+    line-height: 1.5;
+}
+
+/* ==============================
+   ANIMATION (DESKTOP DEFAULT)
+============================== */
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-900px); }
+}
+
+/* ==============================
+   TABLET
+============================== */
+@media (max-width: 992px) {
+    .slide {
+
+        max-width: 260px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    @keyframes scroll {
+        100% { transform: translateX(-780px); }
+    }
+}
+
+/* ==============================
+   MOBILE
+============================== */
+@media (max-width: 600px) {
+    .testimonial-slider {
+        padding: 60px 10px;
+    }
+
+    .slide {
+
+        max-width: 220px;
+    }
+
+    .section-title {
+        font-size: 24px;
+    }
+
+    .section-subtitle {
+        font-size: 13px;
+    }
+
+    .google-logo {
+        width: 50px;
+    }
+
+    @keyframes scroll {
+        100% { transform: translateX(-660px); }
+    }
+}
+
+/* ==============================
+   EXTRA SMALL DEVICES
+============================== */
+@media (max-width: 400px) {
+    .slide {
+        max-width: 200px;
+    }
+
+    .testimonial-card {
+        padding: 15px;
+    }
+
+    @keyframes scroll {
+        100% { transform: translateX(-600px); }
     }
 }
 
